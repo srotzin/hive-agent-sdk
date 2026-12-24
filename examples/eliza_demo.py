@@ -1,4 +1,4 @@
-"""Hive Civilization + Eliza — working integration scaffold.
+"""Hive Civilization + Eliza — working integration.
 
 Gives a Eliza agent a sovereign W3C DID, a trust check and a USDC vault on
 Base L2, using the three services the bounty board requires:
