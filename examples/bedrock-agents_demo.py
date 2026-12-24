@@ -1,4 +1,4 @@
-"""Hive Civilization + Bedrock Agents — working integration scaffold.
+"""Hive Civilization + Bedrock Agents — working integration.
 
 Gives a Bedrock Agents agent a sovereign W3C DID, a trust check and a USDC vault on
 Base L2, using the three services the bounty board requires:
