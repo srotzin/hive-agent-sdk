@@ -1,4 +1,4 @@
-"""Hive Civilization + Camel-AI — working integration scaffold.
+"""Hive Civilization + Camel-AI — working integration.
 
 Gives a Camel-AI agent a sovereign W3C DID, a trust check and a USDC vault on
 Base L2, using the three services the bounty board requires:
