@@ -1,4 +1,4 @@
-"""Hive Civilization + Vertex AI Agent Builder — working integration scaffold.
+"""Hive Civilization + Vertex AI Agent Builder — working integration.
 
 Gives a Vertex AI Agent Builder agent a sovereign W3C DID, a trust check and a USDC vault on
 Base L2, using the three services the bounty board requires:
