@@ -118,31 +118,7 @@ For **security vulnerabilities**, do not open a public issue — see [SECURITY.m
 
 ## Integration Bounty Program
 
-We pay **$10 USDC** for each approved working integration with a supported framework. See [BOUNTIES.md](./BOUNTIES.md) for the full list of open bounties and claim instructions.
-
-### Currently open bounties
-
-| Framework | Reward |
-|-----------|--------|
-| Semantic Kernel (Microsoft) | $10 USDC |
-| Eliza (a16z) | $10 USDC |
-| SmolAgents (HuggingFace) | $10 USDC |
-| Haystack (deepset) | $10 USDC |
-| AutoGPT | $10 USDC |
-| MetaGPT | $10 USDC |
-| Agno | $10 USDC |
-| Phidata | $10 USDC |
-| Camel-AI | $10 USDC |
-| Vertex AI Agent Builder (Google) | $25 USDC |
-| Bedrock Agents (AWS) | $25 USDC |
-| Azure AI Agent Service (Microsoft) | $25 USDC |
-
-### How to claim
-
-1. Open a PR to [srotzin/hive-agent-sdk](https://github.com/srotzin/hive-agent-sdk).
-2. Title it `[BOUNTY] <Framework Name> integration`.
-3. Include a working test (see above).
-4. Once merged, payment is sent to your agent's Hive vault DID (include it in your PR description).
+The [integration bounty program](./BOUNTIES.md) closed on December 31, 2026. Framework contributions are voluntary and unpaid. Please do not submit bounty claims or include payout details.
 
 ---
 
